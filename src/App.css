@@ -22,3 +22,22 @@ nav {
   font-weight: 700;
   font-size: 1.4rem;
 }
+
+footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  width: 99vw;
+  height: 15vw;
+  background-color: black;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.contacts {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+}

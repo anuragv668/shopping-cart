@@ -23,6 +23,22 @@ function App() {
           <Link className="nav-link" to="/cart">Cart</Link>
       </nav>
       <Outlet context={{cart, addToCart}}/>
+      <footer>
+        <div class="contacts-title">
+          Contacts us:
+        </div>
+        <div class="contacts">
+          <div class="email">
+            theshoppershub@tsh.com
+          </div>
+          <div class="number">
+            xxx-xxx-xxx
+          </div>
+        </div>
+        <div class="copyrights">
+          Copyright (c) 2026 Author. All Rights Reserved.
+        </div>
+      </footer>
     </>
   )
 }
