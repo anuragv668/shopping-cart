@@ -22,7 +22,9 @@ function Item ({product }) {
 
   return (
     <div className="itemContainer">
-      <img src={product.image} />
+      <div class="productImage">
+        <img src={product.image} />
+      </div>
       <div className="itemTitle">
         {product.title}
       </div>
