@@ -1,0 +1,14 @@
+.cartItem {
+  border: 2px solid black;
+  height: 100px;
+  max-width: 95vw;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 10px;
+}
+
+.cartItemImage {
+  height: 95%;
+}
