@@ -13,6 +13,10 @@
   height: 95%;
 }
 
+.cartItemTitle {
+  width: 500px
+}
+
 .quantityControl {
   display: flex;
   justify-content: space-between;

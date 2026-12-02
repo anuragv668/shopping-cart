@@ -10,8 +10,7 @@ function Cart () {
   function calculateTotal(newtotal) {
     setTotal((prev) => {
       let number = prev + newtotal;
-      number.toFixed(2);
-      return number
+        return Number(number.toFixed(2));
     });
   }
 
