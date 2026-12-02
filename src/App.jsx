@@ -1,10 +1,11 @@
 import { useState } from "react";
 import { Link, Outlet } from "react-router"
+import useFetch from "./components/products/useFetch/useFetch"
 import "./App.css";
 
 function App() {
   const [cart, setCart] = useState([]);
-
+  const item = useFetch('https://fakestoreapi.com/products');
   function addToCart(item) {
     setCart(prev => [...prev, item] );
   }
@@ -21,7 +22,7 @@ function App() {
           <Link className="nav-link" to="/products">Products</Link>
           <Link className="nav-link" to="/cart">Cart</Link>
       </nav>
-      <Outlet context={{cart, addToCart}}/>
+      <Outlet context={{cart, addToCart, item}}/>
       <footer>
         <div className="contacts-title">
           Contacts us:
