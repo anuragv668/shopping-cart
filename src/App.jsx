@@ -8,8 +8,7 @@ function App() {
   function addToCart(item) {
     setCart(prev => [...prev, item] );
   }
-  console.log(cart);
-
+  
   return (
     <>
       <div className="logo">
@@ -24,18 +23,18 @@ function App() {
       </nav>
       <Outlet context={{cart, addToCart}}/>
       <footer>
-        <div class="contacts-title">
+        <div className="contacts-title">
           Contacts us:
         </div>
-        <div class="contacts">
-          <div class="email">
+        <div className="contacts">
+          <div className="email">
             theshoppershub@tsh.com
           </div>
-          <div class="number">
+          <div className="number">
             xxx-xxx-xxx
           </div>
         </div>
-        <div class="copyrights">
+        <div className="copyrights">
           Copyright (c) 2026 Author. All Rights Reserved.
         </div>
       </footer>

@@ -12,3 +12,29 @@
 .cartItemImage {
   height: 95%;
 }
+
+.quantityControl {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.quantityBtns {
+  background-color: black;
+  color: white;
+  border: 1px solid black;
+  border-radius: 10px;
+  font-weight: 600;
+  height: 1.5rem;
+}
+
+.quantityBtns:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+.quantityBtns:active{
+  background-color: black;
+  color: white;
+}

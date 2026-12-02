@@ -8,7 +8,11 @@ function Cart () {
   let [total, setTotal] = useState(0);
 
   function calculateTotal(newtotal) {
-    setTotal((prev) => prev + newtotal);
+    setTotal((prev) => {
+      let number = prev + newtotal;
+      number.toFixed(2);
+      return number
+    });
   }
 
   return (
@@ -19,8 +23,9 @@ function Cart () {
       <div className="itemGrid">
           {
             cart.map((item) => {
-              calculateTotal(item.product.price * item.itemCount)
-            return <CartItem key={item.product.id} product={item.product} quantity={item.itemCount}/>
+              let num = 1;
+              calculateTotal(item.price * num)
+            return <CartItem key={item.id} product={item} quantity={num} totalling={calculateTotal}/>
             })
           }
       </div>

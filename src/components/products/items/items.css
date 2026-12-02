@@ -14,19 +14,27 @@ img {
 }
 
 .itemControls {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 10px;
-}
-
-.itemControls button {
   background-color: black;
   color: white;
   border: 1px solid black;
   border-radius: 10px;
   font-weight: 600;
   height: 1.5rem;
+}
+
+.added {
+  background-color: #fff;
+  color: black;
+}
+
+.itemControls:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+.itemControls:active{
+  background-color: black;
+  color: white;
 }
 
 .itemTitle {
